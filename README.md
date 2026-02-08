@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0198-house-robber) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 ## Matrix
 |  |
@@ -39,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0104-maximum-depth-of-binary-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0198-house-robber](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0198-house-robber) |
 <!---LeetCode Topics End-->
