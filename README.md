@@ -18,9 +18,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
+## Array
+|  |
+| ------- |
+| [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
+## Matrix
+|  |
+| ------- |
+| [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 <!---LeetCode Topics End-->
