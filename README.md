@@ -12,12 +12,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
+| [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
+| [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 ## Sorting
 |  |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
+| [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 ## Array
 |  |
@@ -54,4 +57,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0263-ugly-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0263-ugly-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
+## Greedy
+|  |
+| ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
 <!---LeetCode Topics End-->
