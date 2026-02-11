@@ -1,27 +1,22 @@
 class Solution {
 public:
     int longestBalanced(vector<int>& nums) {
-        int n = nums.size();
-        int ans = 0;
+        size_t len = 0;
 
-        for (int l = 0; l < n; ++l) {
-            unordered_map<int,int> evenFreq, oddFreq;
-            int evenDistinct = 0, oddDistinct = 0;
+        for (size_t i = 0; i < nums.size(); i++) {
+            auto odd = unordered_map<int, int>();
+            auto even = unordered_map<int, int>();
 
-            for (int r = l; r < n; r++) {
-                int x = nums[r];
-                if (x % 2 == 0) {
-                    if (++evenFreq[x] == 1) evenDistinct++;
-                } else {
-                    if (++oddFreq[x] == 1) oddDistinct++;
-                }
+            for (size_t j = i; j < nums.size(); j++) {
+                auto& c = (nums[j] & 1) ? odd : even;
+                c[nums[j]]++;
 
-                if (evenDistinct == oddDistinct) {
-                    ans = max(ans, r - l + 1);
+                if (odd.size() == even.size()) {
+                    len = max(len, j - i + 1);
                 }
             }
         }
-        return ans;
+
+        return int(len);
     }
-    
 };
