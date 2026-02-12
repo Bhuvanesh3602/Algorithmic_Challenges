@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 ## Binary Tree
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
 | [0198-house-robber](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0213-house-robber-ii) |
+| [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3721-longest-balanced-subarray-ii) |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
+| [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3721-longest-balanced-subarray-ii) |
@@ -107,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
 ## Enumeration
 |  |
