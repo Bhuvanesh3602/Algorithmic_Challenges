@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0091-decode-ways](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0091-decode-ways) |
 | [3340-check-balanced-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3340-check-balanced-string) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
 ## Tree
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0091-decode-ways](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0213-house-robber-ii) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
