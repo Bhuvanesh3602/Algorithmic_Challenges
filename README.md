@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3340-check-balanced-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3340-check-balanced-string) |
+| [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
 ## Tree
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
+| [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3721-longest-balanced-subarray-ii) |
 ## Segment Tree
@@ -100,4 +102,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
+## Counting
+|  |
+| ------- |
+| [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
+## Enumeration
+|  |
+| ------- |
+| [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
 <!---LeetCode Topics End-->
