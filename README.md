@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0342-power-of-four) |
+| [0693-binary-number-with-alternating-bits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0693-binary-number-with-alternating-bits) |
 ## Simulation
 |  |
 | ------- |
