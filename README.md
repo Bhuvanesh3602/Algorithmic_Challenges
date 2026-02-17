@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0226-invert-binary-tree) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
 | [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0226-invert-binary-tree) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
 | [1306-jump-game-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1306-jump-game-iii) |
 | [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0226-invert-binary-tree) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
 | [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
@@ -72,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0226-invert-binary-tree) |
 | [1306-jump-game-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1306-jump-game-iii) |
 ## Dynamic Programming
 |  |
