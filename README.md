@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0007-reverse-integer) |
 | [0067-add-binary](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0067-add-binary) |
+| [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0326-power-of-three) |
@@ -119,10 +120,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
 ## Hash Table
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
+| [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
