@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0091-decode-ways) |
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
+| [0761-special-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0761-special-binary-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2278-percentage-of-letter-in-string) |
 | [3340-check-balanced-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3340-check-balanced-string) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
+| [0761-special-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0761-special-binary-string) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0190-reverse-bits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0190-reverse-bits) |
+| [0761-special-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0761-special-binary-string) |
 | [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3721-longest-balanced-subarray-ii) |
