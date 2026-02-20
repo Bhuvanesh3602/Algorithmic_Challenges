@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [1572-matrix-diagonal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1572-matrix-diagonal-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
+| [3364-minimum-positive-sum-subarray](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3364-minimum-positive-sum-subarray) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3721-longest-balanced-subarray-ii) |
 ## Matrix
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
+| [3364-minimum-positive-sum-subarray](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3364-minimum-positive-sum-subarray) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3721-longest-balanced-subarray-ii) |
 ## Backtracking
@@ -191,4 +193,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
+| [3364-minimum-positive-sum-subarray](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3364-minimum-positive-sum-subarray) |
 <!---LeetCode Topics End-->
