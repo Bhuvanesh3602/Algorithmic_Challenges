@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
+| [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1306-jump-game-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1306-jump-game-iii) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0213-house-robber-ii) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
+| [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
 | [0799-champagne-tower](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0799-champagne-tower) |
 ## Math
 |  |
