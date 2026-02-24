@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0761-special-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0761-special-binary-string) |
+| [1668-maximum-repeating-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1668-maximum-repeating-substring) |
 | [2278-percentage-of-letter-in-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2278-percentage-of-letter-in-string) |
 | [3340-check-balanced-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3340-check-balanced-string) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
 | [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
 | [0799-champagne-tower](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0799-champagne-tower) |
+| [1668-maximum-repeating-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1668-maximum-repeating-substring) |
 ## Math
 |  |
 | ------- |
@@ -209,4 +211,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0062-unique-paths) |
+## String Matching
+|  |
+| ------- |
+| [1668-maximum-repeating-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1668-maximum-repeating-substring) |
 <!---LeetCode Topics End-->
