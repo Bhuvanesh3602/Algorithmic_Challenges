@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0005-longest-palindromic-substring) |
 | [0067-add-binary](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0067-add-binary) |
+| [0076-minimum-window-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0091-decode-ways) |
 | [0205-isomorphic-strings](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0205-isomorphic-strings) |
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
+| [0076-minimum-window-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0076-minimum-window-substring) |
 | [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3364-minimum-positive-sum-subarray) |
