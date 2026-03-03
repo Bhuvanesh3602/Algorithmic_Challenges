@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0761-special-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0761-special-binary-string) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1668-maximum-repeating-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1668-maximum-repeating-substring) |
 | [2278-percentage-of-letter-in-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2278-percentage-of-letter-in-string) |
 | [3340-check-balanced-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3340-check-balanced-string) |
@@ -201,12 +202,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0067-add-binary) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Recursion
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0342-power-of-four) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Sliding Window
 |  |
 | ------- |
