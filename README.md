@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1572-matrix-diagonal-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3364-minimum-positive-sum-subarray) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3721-longest-balanced-subarray-ii) |
 ## Matrix
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3721-longest-balanced-subarray-ii) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
 ## Enumeration
 |  |
