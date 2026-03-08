@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1306-jump-game-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1306-jump-game-iii) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
