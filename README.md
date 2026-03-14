@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0342-power-of-four) |
+| [0492-construct-the-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0492-construct-the-rectangle) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Divide and Conquer
 |  |
