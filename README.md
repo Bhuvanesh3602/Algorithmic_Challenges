@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [0761-special-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0761-special-binary-string) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0213-house-robber-ii) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0190-reverse-bits) |
 | [0761-special-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0761-special-binary-string) |
 | [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0076-minimum-window-substring) |
+| [0169-majority-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
@@ -186,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
