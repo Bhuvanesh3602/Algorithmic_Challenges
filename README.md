@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0342-power-of-four) |
 | [0492-construct-the-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0492-construct-the-rectangle) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1622-fancy-sequence](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1622-fancy-sequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Segment Tree
 |  |
 | ------- |
+| [1622-fancy-sequence](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1622-fancy-sequence) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3721-longest-balanced-subarray-ii) |
 ## Prefix Sum
@@ -252,4 +254,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1971-find-if-path-exists-in-graph) |
+## Design
+|  |
+| ------- |
+| [1622-fancy-sequence](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1622-fancy-sequence) |
 <!---LeetCode Topics End-->
