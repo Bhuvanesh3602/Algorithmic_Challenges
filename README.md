@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
 | [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
 | [0799-champagne-tower](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0799-champagne-tower) |
+| [1025-divisor-game](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1025-divisor-game) |
 | [1668-maximum-repeating-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1668-maximum-repeating-substring) |
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3129-find-all-possible-stable-binary-arrays-i) |
 | [3130-find-all-possible-stable-binary-arrays-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3130-find-all-possible-stable-binary-arrays-ii) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0342-power-of-four) |
 | [0492-construct-the-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0492-construct-the-rectangle) |
+| [1025-divisor-game](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1025-divisor-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1622-fancy-sequence](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1622-fancy-sequence) |
 ## Divide and Conquer
@@ -264,4 +266,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1622-fancy-sequence](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1622-fancy-sequence) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
