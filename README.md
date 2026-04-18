@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [1572-matrix-diagonal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1572-matrix-diagonal-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1848-minimum-distance-to-the-target-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1848-minimum-distance-to-the-target-element) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3364-minimum-positive-sum-subarray) |
 | [3546-equal-sum-grid-partition-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3546-equal-sum-grid-partition-i) |
