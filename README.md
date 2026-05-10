@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1668-maximum-repeating-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1668-maximum-repeating-substring) |
 | [2278-percentage-of-letter-in-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2278-percentage-of-letter-in-string) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3174-clear-digits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3174-clear-digits) |
 | [3340-check-balanced-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3340-check-balanced-string) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3129-find-all-possible-stable-binary-arrays-i) |
 | [3130-find-all-possible-stable-binary-arrays-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3130-find-all-possible-stable-binary-arrays-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3364-minimum-positive-sum-subarray) |
