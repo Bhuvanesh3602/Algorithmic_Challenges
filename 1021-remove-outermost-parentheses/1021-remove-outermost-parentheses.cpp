@@ -12,7 +12,7 @@ public:
                 index[st.top()]=true;
                 st.pop();
             }else st.pop();
-        }
+        }//sfgbrt
         string ans="";
         for(int i=0;i<n;i++)if(index[i])ans+=s[i];
         return ans;
