@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0226-invert-binary-tree) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
 | [0547-number-of-provinces](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [1306-jump-game-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1306-jump-game-iii) |
 | [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1971-find-if-path-exists-in-graph) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [0735-asteroid-collision](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
+| [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [1572-matrix-diagonal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1572-matrix-diagonal-sum) |
 | [3546-equal-sum-grid-partition-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3546-equal-sum-grid-partition-i) |
@@ -117,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [1306-jump-game-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1306-jump-game-iii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1971-find-if-path-exists-in-graph) |
 ## Dynamic Programming
@@ -284,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
