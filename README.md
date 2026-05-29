@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1848-minimum-distance-to-the-target-element) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3364-minimum-positive-sum-subarray) |
 | [3546-equal-sum-grid-partition-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3546-equal-sum-grid-partition-i) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1025-divisor-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1622-fancy-sequence](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1622-fancy-sequence) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
