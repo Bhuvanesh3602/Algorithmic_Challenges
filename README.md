@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [1572-matrix-diagonal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1572-matrix-diagonal-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1696-jump-game-vi](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1696-jump-game-vi) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1848-minimum-distance-to-the-target-element) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1025-divisor-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1622-fancy-sequence](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1622-fancy-sequence) |
+| [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Divide and Conquer
 |  |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
+| [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3129-find-all-possible-stable-binary-arrays-i) |
 | [3130-find-all-possible-stable-binary-arrays-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3130-find-all-possible-stable-binary-arrays-ii) |
