@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0389-find-the-difference](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0389-find-the-difference) |
 | [0761-special-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0761-special-binary-string) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [0735-asteroid-collision](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0735-asteroid-collision) |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [1572-matrix-diagonal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1572-matrix-diagonal-sum) |
@@ -184,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
 ## Two Pointers
@@ -340,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1696-jump-game-vi](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1696-jump-game-vi) |
 ## Monotonic Queue
 |  |
