@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0213-house-robber-ii) |
+| [0264-ugly-number-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0264-ugly-number-ii) |
 | [0337-house-robber-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0337-house-robber-iii) |
 | [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
 | [0799-champagne-tower](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0799-champagne-tower) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0264-ugly-number-ii) |
 | [0326-power-of-three](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0342-power-of-four) |
 | [0492-construct-the-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0492-construct-the-rectangle) |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
+| [0264-ugly-number-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0264-ugly-number-ii) |
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0389-find-the-difference) |
@@ -345,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0264-ugly-number-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1696-jump-game-vi](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1696-jump-game-vi) |
 ## Monotonic Queue
