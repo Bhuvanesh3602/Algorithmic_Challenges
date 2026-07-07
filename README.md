@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0006-zigzag-conversion) |
+| [0013-roman-to-integer](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0091-decode-ways) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0067-add-binary) |
 | [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0076-minimum-window-substring) |
