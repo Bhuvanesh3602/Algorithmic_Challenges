@@ -350,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0092-reverse-linked-list-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0092-reverse-linked-list-ii) |
 ## Heap (Priority Queue)
 |  |
