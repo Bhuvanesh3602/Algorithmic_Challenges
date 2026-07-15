@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0091-decode-ways) |
 | [0151-reverse-words-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0205-isomorphic-strings) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0389-find-the-difference) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0345-reverse-vowels-of-a-string) |
 ## Hash Table
 |  |
 | ------- |
