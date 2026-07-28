@@ -370,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1696-jump-game-vi](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1696-jump-game-vi) |
+## Database
+|  |
+| ------- |
+| [1251-average-selling-price](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1251-average-selling-price) |
 <!---LeetCode Topics End-->
