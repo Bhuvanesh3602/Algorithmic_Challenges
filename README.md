@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0073-set-matrix-zeroes) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
 | [0394-decode-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0735-asteroid-collision) |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
 ## Linked List
 |  |
