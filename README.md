@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0036-valid-sudoku](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0073-set-matrix-zeroes) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0084-largest-rectangle-in-histogram) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0063-unique-paths-ii) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0121-best-time-to-buy-and-sell-stock) |
