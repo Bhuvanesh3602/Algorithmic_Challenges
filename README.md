@@ -388,5 +388,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0180-consecutive-numbers](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0180-consecutive-numbers) |
 | [1251-average-selling-price](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1251-average-selling-price) |
 <!---LeetCode Topics End-->
