@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0014-longest-common-prefix) |
 | [0067-add-binary](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0091-decode-ways) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0036-valid-sudoku](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0036-valid-sudoku) |
@@ -393,4 +395,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1251-average-selling-price](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1251-average-selling-price) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1633-percentage-of-users-attended-a-contest) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
