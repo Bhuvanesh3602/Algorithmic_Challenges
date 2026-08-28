@@ -392,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0180-consecutive-numbers](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0180-consecutive-numbers) |
 | [0183-customers-who-never-order](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0183-customers-who-never-order) |
+| [0610-triangle-judgement](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0620-not-boring-movies) |
 | [1251-average-selling-price](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1251-average-selling-price) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
