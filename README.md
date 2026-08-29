@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0037-sudoku-solver) |
 | [0063-unique-paths-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0063-unique-paths-ii) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0202-happy-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0345-reverse-vowels-of-a-string) |
