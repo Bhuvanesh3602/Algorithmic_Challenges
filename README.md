@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1696-jump-game-vi](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1696-jump-game-vi) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1848-minimum-distance-to-the-target-element) |
+| [2395-find-subarrays-with-equal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2395-find-subarrays-with-equal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2395-find-subarrays-with-equal-sum) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3713-longest-balanced-substring-i](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3713-longest-balanced-substring-i) |
