@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1306-jump-game-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1306-jump-game-iii) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1572-matrix-diagonal-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
 | [0799-champagne-tower](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0799-champagne-tower) |
 | [1025-divisor-game](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1025-divisor-game) |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1668-maximum-repeating-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1668-maximum-repeating-substring) |
 | [1696-jump-game-vi](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1696-jump-game-vi) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2750-ways-to-split-array-into-good-subarrays) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -245,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
@@ -327,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1004-max-consecutive-ones-iii) |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3364-minimum-positive-sum-subarray) |
 ## Combinatorics
 |  |
