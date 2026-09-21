@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0485-max-consecutive-ones](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0485-max-consecutive-ones) |
 | [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [0735-asteroid-collision](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
