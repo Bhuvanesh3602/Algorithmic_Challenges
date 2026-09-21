@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0485-max-consecutive-ones) |
+| [0566-reshape-the-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0566-reshape-the-matrix) |
 | [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [0735-asteroid-collision](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0746-min-cost-climbing-stairs) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0566-reshape-the-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0566-reshape-the-matrix) |
 | [0695-max-area-of-island](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0695-max-area-of-island) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1329-sort-the-matrix-diagonally) |
 | [1572-matrix-diagonal-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1572-matrix-diagonal-sum) |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0067-add-binary) |
+| [0566-reshape-the-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0566-reshape-the-matrix) |
 | [0735-asteroid-collision](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0735-asteroid-collision) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [3174-clear-digits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3174-clear-digits) |
