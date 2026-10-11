@@ -428,4 +428,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0856-score-of-parentheses](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0856-score-of-parentheses) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
