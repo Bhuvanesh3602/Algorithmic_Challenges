@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0016-3sum-closest) |
 | [0169-majority-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0229-majority-element-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0036-valid-sudoku) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0151-reverse-words-in-a-string) |
