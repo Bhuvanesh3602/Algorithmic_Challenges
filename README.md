@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0006-zigzag-conversion) |
+| [0010-regular-expression-matching](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0010-regular-expression-matching) |
 | [0013-roman-to-integer](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0014-longest-common-prefix) |
 | [0067-add-binary](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0067-add-binary) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0010-regular-expression-matching) |
 | [0062-unique-paths](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0063-unique-paths-ii) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0010-regular-expression-matching) |
 | [0231-power-of-two](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0342-power-of-four) |
