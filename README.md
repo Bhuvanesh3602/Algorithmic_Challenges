@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3789-minimum-cost-to-acquire-required-items](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0011-container-with-most-water) |
 | [1382-balance-a-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1382-balance-a-binary-search-tree) |
+| [3789-minimum-cost-to-acquire-required-items](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Binary Search Tree
 |  |
 | ------- |
