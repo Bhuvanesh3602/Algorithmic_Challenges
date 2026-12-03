@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0015-3sum) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0190-reverse-bits) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0004-median-of-two-sorted-arrays) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0209-minimum-size-subarray-sum) |
