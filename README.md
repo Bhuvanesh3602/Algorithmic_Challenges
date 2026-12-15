@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0010-regular-expression-matching) |
 | [0013-roman-to-integer](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0091-decode-ways) |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0085-maximal-rectangle) |
 | [0394-decode-string](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0394-decode-string) |
@@ -444,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0020-valid-parentheses) |
 | [0856-score-of-parentheses](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/0856-score-of-parentheses) |
 ## Manacher
 |  |
