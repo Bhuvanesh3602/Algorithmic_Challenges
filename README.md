@@ -442,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1729-find-followers-count](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/1729-find-followers-count) |
+| [3220-odd-and-even-transactions](https://github.com/Bhuvanesh3602/Algorithmic_Challenges/tree/master/3220-odd-and-even-transactions) |
 ## Trie
 |  |
 | ------- |
